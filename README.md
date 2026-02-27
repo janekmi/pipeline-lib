@@ -209,7 +209,7 @@ gradle test
 
 If you are using proxy settings, enter them in ~/.gradle/gradle.properties
 
-```bash
+```properties
 systemProp.http.proxyHost=proxy.example.com
 systemProp.http.proxyPort=8080
 systemProp.https.proxyHost=proxy.example.com
